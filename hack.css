@@ -1,0 +1,61 @@
+body{
+    background-color: rgb(219, 219, 219);
+}
+h1{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 55px;
+}
+.container{
+    text-align: center;
+    width: 380px;
+    height: 550px;
+    position: absolute;
+    left:490px;
+    top:40px;
+    border-radius: 2px;
+    background-color: white;
+    box-shadow: 0px 0px 10px 1px grey;
+}
+.name{
+    height:30px;
+    width:300px;
+    font-size: 16px;
+    margin:20px;
+}
+.pass{
+    height:30px;
+    width: 300px;
+    font-size: 16px;
+}
+.loginbtn{
+    position:relative;
+    top:38px;
+    width:310px;
+    height:40px;
+    cursor:pointer;
+    color:white;
+    border:none;
+    background-color: rgb(120, 120, 206);
+    transition:background 0.08s ease;
+}
+#fgpass{
+    position:absolute;
+    top: 350px;
+    left:40px;
+    font-size: 20px;
+    cursor: pointer;
+}
+#signup{
+    position:absolute;
+    top: 350px;
+    left:255px;
+    font-size: 20px;
+    cursor: pointer;
+}
+input::placeholder{
+    color:rgba(79, 80, 82, 0.459);
+    padding:5px;
+}
+.loginbtn:hover{
+    background-color: rgb(190, 190, 211);
+}
